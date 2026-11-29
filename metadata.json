@@ -1,0 +1,8 @@
+{
+  "name": "REFOCUS",
+  "description": "Your Focus. Your Comeback. An intelligent study companion with Smart Return tab recovery, distraction-free Focus Room, and habit analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
